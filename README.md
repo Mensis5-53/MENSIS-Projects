@@ -1,3 +1,6 @@
-GitHub Account of Kenneth James C. Mensis
+GitHub Account of Kenneth Mensis
 
-This workspace serves as a storage for coding-related projects, currently only java projects but will probably contain other languages in the future.
+This workspace is for storage of coding-related projects.
+Currently java projects only.
+
+Will contain other languages in the future.
