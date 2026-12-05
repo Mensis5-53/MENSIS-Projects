@@ -18,7 +18,8 @@ public class SohCahToa {
         } else if (angle == 90) {
             result = Math.sqrt(4)/2.0;
         } else {
-            System.out.println("\n\nUnsupported Angle!");
+            System.out.println("\n\n===== ERROR =====");
+            System.out.println("\nUnsupported Angle!");
             System.out.println("Special Angles Only!");
             System.out.println("Special Angles: ( 0, 15, 30, 45, 60, 75, 90 )");
         }
@@ -40,7 +41,8 @@ public class SohCahToa {
         } else if (angle == 0) {
             result = Math.sqrt(4)/2.0;
         } else {
-            System.out.println("\n\nUnsupported Angle!");
+            System.out.println("\n\n===== ERROR =====");
+            System.out.println("\nUnsupported Angle!");
             System.out.println("Special Angles Only!");
             System.out.println("Special Angles: 0, 15, 30, 45, 60, 75, 90");
         }
@@ -62,7 +64,8 @@ public class SohCahToa {
         } else if (angle == 90) {
             System.out.println("\nUndefined ((Math.sqrt(4)/2.0) / (0/2.0))");
         } else {
-            System.out.println("\n\nUnsupported Angle!");
+            System.out.println("\n\n===== ERROR =====");
+            System.out.println("\nUnsupported Angle!");
             System.out.println("Special Angles Only!");
             System.out.println("Special Angles: ( 0, 15, 30, 45, 60, 75, 90 )");
         }
